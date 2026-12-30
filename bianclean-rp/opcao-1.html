@@ -52,6 +52,7 @@ summary{font-weight:700;cursor:pointer}details p{color:var(--mut);margin-top:8px
 form.orc{display:grid;gap:12px;max-width:560px}form.orc input,form.orc textarea,form.orc select{font:inherit;padding:12px 14px;border:1px solid #d7dbe0;border-radius:10px;width:100%}
 form.orc button{border:0;cursor:pointer;font:inherit}
 .sobre{max-width:760px;font-size:17px;color:var(--tx)}
+.path{background:#fff}.path-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.path-card{border:1px solid #e2e8f0;border-radius:18px;padding:22px;background:#f8fafc}.path-card b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;margin-bottom:12px}.path-card p{color:var(--mut)}.proofband{background:linear-gradient(135deg,var(--c),var(--c2));color:#fff;border-radius:24px;padding:30px;display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center}.proofband .num{font-size:58px;font-weight:900;line-height:1}.proofband .st{color:#fde68a;font-size:24px;letter-spacing:3px}.proofband p{opacity:.94}@media(max-width:760px){.proofband{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -71,6 +72,16 @@ form.orc button{border:0;cursor:pointer;font:inherit}
   </div>
 </div></section>
 
+<section class="path"><div class="wrap">
+  <h2>Do Google ao orçamento, sem complicação</h2>
+  <p class="sub">Você encontrou a BianClean, viu a avaliação de outros clientes e pode pedir pelo WhatsApp em poucos toques.</p>
+  <div class="path-grid">
+    <div class="path-card"><b>1</b><h3>Confira a confiança</h3><p>Nota 5,0 em 57 avaliações no Google.</p></div>
+    <div class="path-card"><b>2</b><h3>Escolha o serviço</h3><p>Sofás, colchões, tapetes e estofados em geral.</p></div>
+    <div class="path-card"><b>3</b><h3>Peça o orçamento</h3><p>Chame no WhatsApp e conte o que precisa limpar.</p></div>
+  </div>
+</div></section>
+
 <section><div class="wrap">
   <h2>O que fazemos</h2>
   <p class="sub">Qualidade, prazo cumprido e garantia.</p>
@@ -78,11 +89,7 @@ form.orc button{border:0;cursor:pointer;font:inherit}
 </div></section>
 
 <section class="alt"><div class="wrap"><h2>Sobre a BianClean Limpeza a seco de estofados</h2><p class="sobre">A BianClean é especializada em limpeza a seco de estofados em São José do Rio Preto, com nota 5,0 no Google em 57 avaliações. Atendimento com horário amplo, inclusive aos fins de semana.</p></div></section>
-<section class="alt"><div class="wrap">
-  <h2>O que dizem nossos clientes</h2>
-  <p class="sub">Avaliações reais publicadas no Google.</p>
-  <div class="grid"><div class="card quote"><p>Confira nossas avaliações no Google.</p></div></div>
-</div></section>
+<section class="alt"><div class="wrap"><div class="proofband"><div><div class="st">★★★★★</div><div class="num">5,0</div></div><div><h2>57 avaliações no Google</h2><p>A confiança de quem já contratou é o primeiro argumento para o próximo cliente chamar a BianClean.</p></div><a class="btn" style="background:#fff;color:var(--c)" href="https://wa.me/5517992025498?text=Ol%C3%A1%21%20Vi%20a%20nota%205%2C0%20da%20BianClean%20no%20Google%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></div></div></section>
 
 <section><div class="wrap"><h2>Peça seu orçamento</h2><p class="sub">Preencha e a mensagem já abre pronta no WhatsApp.</p><form class="orc" onsubmit="event.preventDefault();var f=this;var m='Olá! Meu nome é '+f.n.value+'. Gostaria de um orçamento de '+f.s.value+'. '+f.d.value;window.open('https://wa.me/5517992025498?text='+encodeURIComponent(m))"><input name="n" placeholder="Seu nome" required><select name="s"><option>Limpeza de sofás</option><option>Colchões e camas</option><option>Tapetes e carpetes</option><option>Estofados em geral</option></select><textarea name="d" rows="3" placeholder="Conte um pouco do que precisa (medidas, bairro, prazo...)"></textarea><button class="btn" type="submit">Enviar pelo WhatsApp</button></form></div></section>
 <section id="onde"><div class="wrap info">
